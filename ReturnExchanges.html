@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Returns & Exchanges - Loom And Lines. Easy return and exchange process with 30-day guarantee.">
+    <meta name="keywords" content="Returns, Exchanges, Refunds, Loom And Lines, return policy">
+    <meta name="author" content="Loom And Lines">
+    <link rel="icon" href="images/logowhite.png" type="image/x-icon">
+    <!-- css -->
+    <link rel="stylesheet" href="Style/login.css">
+    <link rel="stylesheet" href="Style/main.css">
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <!-- icon -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Returns & Exchanges - Loom And Lines</title>
+</head>
+<body>
+    <header class="container" id="header">
+        <div class="header_top">
+            <div class="header_social">
+                <a href="https://www.instagram.com/loomandlimes/" target="_blank" title="Follow us on Instagram">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://www.facebook.com/loomandlimes" target="_blank" title="Like us on Facebook">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+                <a href="https://www.tiktok.com/@loomandlimes" target="_blank" title="Follow us on TikTok">
+                    <ion-icon name="logo-tiktok"></ion-icon>
+                </a>
+                <a href="https://www.pinterest.com/loomandlimes" target="_blank" title="Follow us on Pinterest">
+                    <ion-icon name="logo-pinterest"></ion-icon>
+                </a>
+            </div>
+            <img src="images/logo_block.png" alt="page logo" id="logo">
+            <div class="header_actions">
+                <div id="display_login">
+                    <a href="#" id="logout" onclick="logout();">
+                        <span id="signout">Sign Out</span>
+                        <ion-icon name="log-out-outline"></ion-icon>
+                    </a>
+                </div>
+                <a href="login.html" title="Login" id="login_btn">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                </a>
+                <a href="#" class="icon-cart">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span id="cart-counter">0</span>
+                </a>
+            </div>
+        </div>
+        <nav id="navbar">
+            <menu>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="ContactUs.html">Contact</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <section id="login">
+        <div class="container">
+            <h1 class="section-header">Returns & Exchanges</h1>
+            <div id="form">
+                <div class="info-content">
+                    <h2>Easy Returns & Exchanges</h2>
+                    <p>We want you to be completely satisfied with your purchase. If you need to return or exchange an item, our process is simple and hassle-free.</p>
+
+                    <div class="return-guarantees">
+                        <div class="guarantee-card">
+                            <h3><ion-icon name="calendar-outline"></ion-icon> 30-Day Return Window</h3>
+                            <p>You have 30 days from the date of purchase to return or exchange any item. No questions asked on most items.</p>
+                        </div>
+
+                        <div class="guarantee-card">
+                            <h3><ion-icon name="swap-outline"></ion-icon> Free Exchanges</h3>
+                            <p>Exchange items for another size, color, or style completely free of charge with prepaid return label.</p>
+                        </div>
+
+                        <div class="guarantee-card">
+                            <h3><ion-icon name="cash-outline"></ion-icon> Full Refunds</h3>
+                            <p>Return your item and receive a full refund. Refunds are processed within 5-10 business days of receipt.</p>
+                        </div>
+
+                        <div class="guarantee-card">
+                            <h3><ion-icon name="checkmark-circle-outline"></ion-icon> Satisfaction Guarantee</h3>
+                            <p>If you're not satisfied with your purchase, we'll make it right. Your satisfaction is our priority.</p>
+                        </div>
+                    </div>
+
+                    <div class="return-conditions">
+                        <h3>Return Eligibility</h3>
+                        <h4>Items Can Be Returned If:</h4>
+                        <ul>
+                            <li>Returned within 30 days of purchase</li>
+                            <li>In original, unworn condition with tags attached</li>
+                            <li>Items are not final sale or clearance items</li>
+                            <li>Items show no signs of wear or damage</li>
+                        </ul>
+                        <h4>Non-Returnable Items:</h4>
+                        <ul>
+                            <li>Clearance or final sale items</li>
+                            <li>Items labeled as non-returnable</li>
+                            <li>Customized or personalized items</li>
+                            <li>Items ordered from special sales or promotions</li>
+                        </ul>
+                    </div>
+
+                    <div class="return-process">
+                        <h3><ion-icon name="list-outline"></ion-icon> How to Return an Item</h3>
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <div>
+                                <h4>Start Your Return</h4>
+                                <p>Visit your account, find the order, and click "Return Item" to initiate the return process.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <div>
+                                <h4>Select Items</h4>
+                                <p>Choose which items you want to return and select your reason from the dropdown menu.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <div>
+                                <h4>Get Return Label</h4>
+                                <p>Receive a prepaid return shipping label via email. Print it and attach it to your package.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">4</span>
+                            <div>
+                                <h4>Ship Back</h4>
+                                <p>Drop your package at any carrier location. Track your return using the provided tracking number.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">5</span>
+                            <div>
+                                <h4>Process Refund</h4>
+                                <p>Once we receive and inspect your return, we process your refund within 5-10 business days.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exchange-process">
+                        <h3><ion-icon name="repeat-outline"></ion-icon> Exchanges</h3>
+                        <p>Exchanging items is easy:</p>
+                        <ol>
+                            <li>Place a new order for the item you want (different size, color, or style)</li>
+                            <li>Use the return process to send back your original item</li>
+                            <li>We'll refund your shipping on your original purchase</li>
+                        </ol>
+                        <p><strong>Or:</strong> Contact our customer service team to arrange an expedited exchange. We can often ship your new item before receiving your return.</p>
+                    </div>
+
+                    <div class="refund-timeline">
+                        <h3>Refund Timeline</h3>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <td><strong>You Ship Item</strong></td>
+                                    <td>Day 1</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Transit to Warehouse</strong></td>
+                                    <td>3-5 Business Days</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Inspection & Processing</strong></td>
+                                    <td>2-3 Business Days</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Refund Issued</strong></td>
+                                    <td>5-10 Business Days to Your Account</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="faq-section">
+                        <h3>Return FAQs</h3>
+                        <div class="faq-item">
+                            <h4>Can I return items purchased on sale?</h4>
+                            <p>Yes, sale items can be returned for a refund of the sale price you paid, provided they meet our return conditions.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>What if I received a damaged item?</h4>
+                            <p>Please contact us immediately with photos. We'll arrange a replacement or refund right away at no cost to you.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Do I pay for return shipping?</h4>
+                            <p>No, we provide a prepaid return shipping label for all returns. Return shipping is completely free.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>How do I track my return?</h4>
+                            <p>Use the tracking number on your return label to monitor your shipment through our carrier's tracking system.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Can I exchange without returning first?</h4>
+                            <p>For in-stock items, we can sometimes ship your new item before receiving your return. Contact support to arrange this.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollBtn"><ion-icon name="arrow-up-outline" id="btn-up"></ion-icon></button>
+
+    <!-- cart -->
+    <div class="cart-section">
+        <div class="cart-header">
+            <h2>SHOPPING CART</h2>
+            <div class="closeCart">
+                <ion-icon name="close-outline" id="closeCart"></ion-icon>
+            </div>
+        </div>
+        <div class="cart_products">
+            <!-- add cart products in js -->
+        </div>
+        <div class="cart_total">
+            <h3>Total:</h3>
+            <span id="total_price"></span>
+        </div>
+        <div class="btn_control">
+            <button class="viewCart" onclick="viewCart();">View Cart</button>
+            <button class="checkout" onclick="checkOut();">Check Out</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="images/logowhite.png" alt="logo" width="140">
+                <p>The customer is at the heart of our unique business model, which includes design.</p>
+            </div>
+            <div class="footer-list">
+                <div class="list">
+                    <h4>SHOPPING</h4>
+                    <ul>
+                        <li><a href="products.html?category=Clothing">Clothing Store</a></li>
+                        <li><a href="products.html?category=Shoes">Trending Shoes</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                        <li><a href="products.html?category=Home">Home & Decor</a></li>
+                    </ul>
+                </div>
+                <div class="list">
+                    <h4>Customer Services</h4>
+                    <ul>
+                        <li><a href="ContactUs.html">Contact Us</a></li>
+                        <li><a href="PaymentMethods.html">Payment Methods</a></li>
+                        <li><a href="Delivery.html">Delivery</a></li>
+                        <li><a href="ReturnExchanges.html">Return & Exchanges</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-company-name">
+                © 2024 All right reserved.Made with <ion-icon name="heart"></ion-icon>
+                by <a href="https://www.upwork.com/freelancers/~01a11a163a8ee98a35" id="author">Manjeet & Priya</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/cart.js"></script>
+</body>
+</html>

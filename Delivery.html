@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delivery Information - Loom And Lines. Fast, reliable shipping to your doorstep worldwide.">
+    <meta name="keywords" content="Delivery, Shipping, Loom And Lines, worldwide shipping, delivery times">
+    <meta name="author" content="Loom And Lines">
+    <link rel="icon" href="images/logowhite.png" type="image/x-icon">
+    <!-- css -->
+    <link rel="stylesheet" href="Style/login.css">
+    <link rel="stylesheet" href="Style/main.css">
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <!-- icon -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Delivery - Loom And Lines</title>
+</head>
+<body>
+    <header class="container" id="header">
+        <div class="header_top">
+            <div class="header_social">
+                <a href="https://www.instagram.com/loomandlines/" target="_blank" title="Follow us on Instagram">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://www.facebook.com/loomandlines" target="_blank" title="Like us on Facebook">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+                <a href="https://www.tiktok.com/@loomandlines" target="_blank" title="Follow us on TikTok">
+                    <ion-icon name="logo-tiktok"></ion-icon>
+                </a>
+                <a href="https://www.pinterest.com/loomandlines" target="_blank" title="Follow us on Pinterest">
+                    <ion-icon name="logo-pinterest"></ion-icon>
+                </a>
+            </div>
+            <img src="images/logo_block.png" alt="page logo" id="logo">
+            <div class="header_actions">
+                <div id="display_login">
+                    <a href="#" id="logout" onclick="logout();">
+                        <span id="signout">Sign Out</span>
+                        <ion-icon name="log-out-outline"></ion-icon>
+                    </a>
+                </div>
+                <a href="login.html" title="Login" id="login_btn">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                </a>
+                <a href="#" class="icon-cart">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span id="cart-counter">0</span>
+                </a>
+            </div>
+        </div>
+        <nav id="navbar">
+            <menu>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="ContactUs.html">Contact</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <section id="login">
+        <div class="container">
+            <h1 class="section-header">Delivery Information</h1>
+            <div id="form">
+                <div class="info-content">
+                    <h2>Shipping & Delivery</h2>
+                    <p>We provide fast and reliable delivery services worldwide. Learn more about our shipping options and delivery times.</p>
+
+                    <div class="delivery-options">
+                        <div class="option-card">
+                            <h3><ion-icon name="rocket-outline"></ion-icon> Express Delivery</h3>
+                            <p><strong>Delivery Time:</strong> 1-2 Business Days</p>
+                            <p><strong>Cost:</strong> $25 (Free on orders over $200)</p>
+                            <p>Get your items quickly with our express shipping option. Available for most locations.</p>
+                        </div>
+
+                        <div class="option-card">
+                            <h3><ion-icon name="car-outline"></ion-icon> Standard Delivery</h3>
+                            <p><strong>Delivery Time:</strong> 5-7 Business Days</p>
+                            <p><strong>Cost:</strong> Free on orders over $100, otherwise $10</p>
+                            <p>Our standard shipping option offers excellent value with reliable delivery.</p>
+                        </div>
+
+                        <div class="option-card">
+                            <h3><ion-icon name="earth-outline"></ion-icon> International Shipping</h3>
+                            <p><strong>Delivery Time:</strong> 10-21 Business Days</p>
+                            <p><strong>Cost:</strong> Calculated at checkout based on destination</p>
+                            <p>We ship to over 150 countries worldwide with full tracking.</p>
+                        </div>
+
+                        <div class="option-card">
+                            <h3><ion-icon name="storefront-outline"></ion-icon> Store Pickup</h3>
+                            <p><strong>Delivery Time:</strong> 2-3 Business Days</p>
+                            <p><strong>Cost:</strong> Free</p>
+                            <p>Pick up your order at our flagship store with your order confirmation.</p>
+                        </div>
+                    </div>
+
+                    <div class="shipping-info">
+                        <h3><ion-icon name="checkmark-circle-outline"></ion-icon> Shipping Details</h3>
+                        <ul>
+                            <li><strong>Free Shipping:</strong> On all US orders over $100</li>
+                            <li><strong>Order Processing:</strong> 1-2 business days before shipping</li>
+                            <li><strong>Tracking:</strong> Real-time tracking for all shipments</li>
+                            <li><strong>Packaging:</strong> Eco-friendly packaging materials used</li>
+                            <li><strong>Insurance:</strong> All shipments are insured against damage</li>
+                            <li><strong>Signature Required:</strong> Available upon request for high-value items</li>
+                        </ul>
+                    </div>
+
+                    <div class="delivery-areas">
+                        <h3>Delivery Zones</h3>
+                        <div class="zones">
+                            <div class="zone">
+                                <h4>Continental US</h4>
+                                <p>Standard: 5-7 days<br>Express: 1-2 days</p>
+                            </div>
+                            <div class="zone">
+                                <h4>Alaska & Hawaii</h4>
+                                <p>Standard: 7-10 days<br>Express: 3-5 days</p>
+                            </div>
+                            <div class="zone">
+                                <h4>Canada</h4>
+                                <p>Standard: 7-10 days<br>Express: 3-5 days</p>
+                            </div>
+                            <div class="zone">
+                                <h4>International</h4>
+                                <p>Standard: 10-21 days<br>Varies by location</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-section">
+                        <h3>Delivery FAQs</h3>
+                        <div class="faq-item">
+                            <h4>How can I track my order?</h4>
+                            <p>Once your order ships, you'll receive a tracking number via email. Use this number on the carrier's website for real-time updates.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>What if my item doesn't arrive on time?</h4>
+                            <p>Contact our support team immediately. We'll investigate and provide a replacement or refund if the carrier is responsible.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Can I change my delivery address after ordering?</h4>
+                            <p>Yes, but only if your order hasn't shipped yet. Contact us within 24 hours of placing your order to modify the address.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Do you ship internationally?</h4>
+                            <p>Yes! We ship to over 150 countries. International shipping costs and times are calculated based on your destination.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button id="scrollBtn"><ion-icon name="arrow-up-outline" id="btn-up"></ion-icon></button>
+
+    <!-- cart -->
+    <div class="cart-section">
+        <div class="cart-header">
+            <h2>SHOPPING CART</h2>
+            <div class="closeCart">
+                <ion-icon name="close-outline" id="closeCart"></ion-icon>
+            </div>
+        </div>
+        <div class="cart_products">
+            <!-- add cart products in js -->
+        </div>
+        <div class="cart_total">
+            <h3>Total:</h3>
+            <span id="total_price"></span>
+        </div>
+        <div class="btn_control">
+            <button class="viewCart" onclick="viewCart();">View Cart</button>
+            <button class="checkout" onclick="checkOut();">Check Out</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="images/logowhite.png" alt="logo" width="140">
+                <p>The customer is at the heart of our unique business model, which includes design.</p>
+            </div>
+            <div class="footer-list">
+                <div class="list">
+                    <h4>SHOPPING</h4>
+                    <ul>
+                        <li><a href="products.html?category=Clothing">Clothing Store</a></li>
+                        <li><a href="products.html?category=Shoes">Trending Shoes</a></li>
+                        <li><a href="products.html?category=Accessories">Accessories</a></li>
+                        <li><a href="products.html?category=Home">Home & Decor</a></li>
+                    </ul>
+                </div>
+                <div class="list">
+                    <h4>Customer Services</h4>
+                    <ul>
+                        <li><a href="ContactUs.html">Contact Us</a></li>
+                        <li><a href="Delivery.html">Delivery</a></li>
+                        <li><a href="ReturnExchanges.html">Return & Exchanges</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-company-name">
+                © 2024 All right reserved.Made with <ion-icon name="heart"></ion-icon>
+                by <a href="https://www.upwork.com/freelancers/~01a11a163a8ee98a35" id="author">Manjeet & Priya</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/cart.js"></script>
+</body>
+</html>
